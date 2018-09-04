@@ -9,11 +9,11 @@ contract ERC1363ReceiverMock is ERC1363Receiver {
   bool reverts;
 
   event Received(
-    address _operator,
-    address _from,
-    uint256 _value,
-    bytes _data,
-    uint256 _gas
+    address operator,
+    address from,
+    uint256 value,
+    bytes data,
+    uint256 gas
   );
 
   constructor(bytes4 _retval, bool _reverts) public {
